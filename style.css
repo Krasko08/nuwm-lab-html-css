@@ -1,0 +1,85 @@
+/* 1. Скидання базових відступів браузера (Гарна практика) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Стилі для всього тіла сторінки */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6; /* Світло-сірий приємний фон */
+    color: #333333;            /* Темно-сірий текст для кращої доступності/контрасту */
+    padding: 20px;
+}
+
+/* 3. Стилізація шапки (Header) */
+header {
+    background-color: #1e1e24; /* Темний колір, як тема VS Code */
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #4fc3f7; /* Блакитний акцент */
+    font-size: 1.2rem;
+}
+
+/* 4. Стилі для карток із контентом (Тема: Блокова модель) */
+.card {
+    background: #ffffff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Легка тінь */
+}
+
+.card h2 {
+    color: #1e1e24;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4fc3f7;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+/* Стилізація списку всередині картки */
+ul {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* 5. Стилі для зони доступності та зображення */
+.accessibility-zone img {
+    width: 100%;       /* Зображення розтягується на всю ширину картки */
+    max-width: 600px;  /* Але не стає більшим за 600px */
+    height: auto;      /* Зберігає пропорції */
+    border-radius: 6px;
+    margin-top: 15px;
+    display: block;
+}
+
+/* 6. Підвал (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777777;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
